@@ -9,8 +9,8 @@ This document tracks progress across the 16 modules in the **Logic Building with
 
 | Metric | Value |
 |---|---|
-| **Total Programs Completed** | **343** |
-| **Language Breakdown** | C: 227 \| C++: 36 \| Java: 46 \| JavaScript: 34 |
+| **Total Programs Completed** | **368** |
+| **Language Breakdown** | C: 247 \| C++: 41 \| Java: 46 \| JavaScript: 34 |
 | **Modules Started** | **6 / 16** |
 | **Current Active Module** | 01. Logic Building, 02. Arrays & Matrices, 03. Strings, 04. Bit Manipulation, 06. Structures & Generic Programming, 10. Core Java |
 
@@ -20,7 +20,7 @@ This document tracks progress across the 16 modules in the **Logic Building with
 
 | Compartment | C | C++ | Java | JavaScript | Compartment Total |
 |---|---:|---:|---:|---:|---:|
-| 01. Logic Building | 177 | 26 | 31 | 30 | 264 |
+| 01. Logic Building | 197 | 31 | 31 | 30 | 289 |
 | 02. Arrays & Matrices | 0 | 0 | 0 | 4 | 4 |
 | 03. Strings | 39 | 0 | 0 | 0 | 39 |
 | 04. Bit Manipulation | 11 | 0 | 0 | 0 | 11 |
@@ -36,7 +36,7 @@ This document tracks progress across the 16 modules in the **Logic Building with
 | 14. Multithreading | 0 | 0 | 0 | 0 | 0 |
 | 15. Object-Oriented Design | 0 | 0 | 0 | 0 | 0 |
 | 16. Design Patterns & LLD | 0 | 0 | 0 | 0 | 0 |
-| **Overall Total** | **227** | **36** | **46** | **34** | **343** |
+| **Overall Total** | **247** | **41** | **46** | **34** | **368** |
 
 ---
 
@@ -56,3 +56,4 @@ This document tracks progress across the 16 modules in the **Logic Building with
 | 2026-11-07 | 01. Logic Building, 06. Structures & Generic Programming | 25 | `13277a2` |
 | 2026-11-08 | 04. Bit Manipulation | 11 | `8eeec57` |
 | 2026-11-09 | 01. Logic Building | 20 | `5e9a3e7` |
+| 2026-11-14 | 01. Logic Building | 25 | `7f9a1fd` |
