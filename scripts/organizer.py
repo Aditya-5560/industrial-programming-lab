@@ -36,31 +36,42 @@ COMPARTMENTS = [
 ]
 
 ORGANIZATION_PLAN = [
-    # C Programs (Module 01 - Logic Building)
-    ('Assignment10-1.c', '01-logic-building/c/173-calculate-circle-area.c'),
-    ('Assignment10-2.c', '01-logic-building/c/174-calculate-rectangle-area.c'),
-    ('Assignment10-3.c', '01-logic-building/c/175-convert-kilometer-to-meter.c'),
-    ('Assignment10-4.c', '01-logic-building/c/176-convert-fahrenheit-to-celsius.c'),
-    ('Assignment10-5.c', '01-logic-building/c/177-convert-square-feet-to-square-meter.c'),
-
     # C++ Programs (Module 01 - Logic Building)
-    ('Assignment7-1.cpp', '01-logic-building/cpp/15-pattern-alternating-dollar-asterisk.cpp'),
-    ('Assignment7-2.cpp', '01-logic-building/cpp/16-display-linear-number-sequence.cpp'),
-    ('Assignment7-3.cpp', '01-logic-building/cpp/17-display-symmetric-number-line.cpp'),
-    ('Assignment7-4.cpp', '01-logic-building/cpp/18-display-odd-numbers-sequence.cpp'),
-    ('Assignment7-5.cpp', '01-logic-building/cpp/19-display-multiples-sequence.cpp'),
-    ('Assignment8-1.cpp', '01-logic-building/cpp/20-number-range-classification-small-medium-large.cpp'),
-    ('Assignment8-2.cpp', '01-logic-building/cpp/21-single-digit-to-word-converter.cpp'),
-    ('Assignment9-1.cpp', '01-logic-building/cpp/22-pattern-sequential-asterisk-hash.cpp'),
-    ('Assignment9-2.cpp', '01-logic-building/cpp/23-currency-conversion-usd-to-inr.cpp'),
-    ('Assignment9-3.cpp', '01-logic-building/cpp/24-calculate-even-factorial.cpp'),
-    ('Assignment9-4.cpp', '01-logic-building/cpp/25-calculate-odd-factorial.cpp'),
-    ('Assignment9-5.cpp', '01-logic-building/cpp/26-factorial-difference-even-and-odd.cpp'),
+    ('Assignment11-1.cpp', '01-logic-building/cpp/27-range-display-inclusive-sequence.cpp'),
+    ('Assignment11-2.cpp', '01-logic-building/cpp/28-range-display-even-numbers.cpp'),
+    ('Assignment11-3.cpp', '01-logic-building/cpp/29-range-summation-accumulator.cpp'),
+    ('Assignment11-4.cpp', '01-logic-building/cpp/30-range-summation-even-numbers.cpp'),
+    ('Assignment11-5.cpp', '01-logic-building/cpp/31-range-display-reverse-order.cpp'),
 
-    # JavaScript Programs (Module 01 - Logic Building)
-    ('Assignment8-3.js', '01-logic-building/js/28-calculate-factorial.js'),
-    ('Assignment8-4.js', '01-logic-building/js/29-display-multiplication-table.js'),
-    ('Assignment8-5.js', '01-logic-building/js/30-display-multiplication-table-reverse.js'),
+    # C Programs (Module 01 - Logic Building)
+    ('Assignment12-2.c', '01-logic-building/c/178-check-digit-zero-presence.c'),
+    ('Assignment12-3.c', '01-logic-building/c/179-count-digit-two-frequency.c'),
+    ('Assignment12-5.c', '01-logic-building/c/180-count-digits-less-than-six.c'),
+    ('Assignment13-1.c', '01-logic-building/c/181-count-even-digits-frequency.c'),
+    ('Assignment13-2.c', '01-logic-building/c/182-count-odd-digits-frequency.c'),
+    ('Assignment13-3.c', '01-logic-building/c/183-count-digits-in-range-three-to-seven.c'),
+    ('Assignment13-4.c', '01-logic-building/c/184-multiplication-of-all-digits.c'),
+    ('Assignment13-5.c', '01-logic-building/c/185-difference-summation-even-odd-digits.c'),
+    ('Assignment14-1.c', '01-logic-building/c/186-multiplication-of-all-factors.c'),
+    ('Assignment14-2.c', '01-logic-building/c/187-display-factors-decreasing-order.c'),
+    ('Assignment14-3.c', '01-logic-building/c/188-display-non-factors.c'),
+    ('Assignment14-4.c', '01-logic-building/c/189-summation-of-non-factors.c'),
+    ('Assignment14-5.c', '01-logic-building/c/190-difference-summation-factors-and-non-factors.c'),
+    ('Assignment15-2.c', '01-logic-building/c/191-check-number-greater-than-hundred.c'),
+    ('Assignment15-3.c', '01-logic-building/c/192-check-two-numbers-equality.c'),
+    ('Assignment15-4.c', '01-logic-building/c/193-multiply-three-numbers-non-zero-filter.c'),
+    ('Assignment15-5.c', '01-logic-building/c/194-calculate-marks-percentage.c'),
+    ('Assignment16-2.c', '01-logic-building/c/195-pattern-grid-alternating-case-alphabet.c'),
+    ('Assignment16-4.c', '01-logic-building/c/196-pattern-grid-reverse-row-numbers.c'),
+    ('Assignment16-5.c', '01-logic-building/c/197-pattern-grid-continuous-linear-numbers.c'),
+]
+
+FLAGGED_DUPLICATES = [
+    ('Assignment12-1.c', '01-logic-building/c/85-display-digits-negative-input-filter.c', 'Identical digit extraction while loop with negative filter printing iNo % 10'),
+    ('Assignment12-4.c', 'Assignment12-3.c', 'Exact functional duplicate of digit counting loop, only differing by comparing digit 4 vs 2'),
+    ('Assignment15-1.c', '03-strings/c/09-string-input-scanf-space-delimiter.c', 'Identical single-word string input via scanf and printf display'),
+    ('Assignment16-1.c', '01-logic-building/c/167-pattern-grid-column-incrementing-characters.c', 'Identical nested loops printing A B C D across all rows'),
+    ('Assignment16-3.c', '01-logic-building/c/166-pattern-grid-row-incrementing-characters.c', 'Identical nested loops printing A A A A, B B B B, C C C C across rows'),
 ]
 
 def sha256_of(path):
@@ -147,8 +158,6 @@ def update_progress_md(counts, totals):
     for comp in COMPARTMENTS:
         c = counts[comp]
         num = comp[:2]
-        # Match pattern: | 01. Logic Building | 172 | 14 | 31 | 27 | 244 |
-        # Use regex to find row starting with | {num}.
         pattern = rf'\| {num}\.\s+([^|]+)\s+\|\s+\d+\s+\|\s+\d+\s+\|\s+\d+\s+\|\s+\d+\s+\|\s+\d+\s+\|'
         m = re.search(pattern, content)
         if m:
@@ -167,7 +176,7 @@ def update_progress_md(counts, totals):
         f.write(content)
 
 def cmd_organize():
-    print(f'Starting organization of {len(ORGANIZATION_PLAN)} programs...')
+    print(f'Starting organization of {len(ORGANIZATION_PLAN)} verified programs...')
     all_ok = True
     results = []
 
@@ -201,6 +210,9 @@ def cmd_organize():
         update_progress_md(counts, totals)
         print('\nUpdated PROGRESS.md successfully.')
         print(f"Total Programs: {totals['total']} (C: {totals['c']}, C++: {totals['cpp']}, Java: {totals['java']}, JS: {totals['js']})")
+        print(f"\nRetained {len(FLAGGED_DUPLICATES)} flagged duplicate(s) in daily-inbox per Section 8:")
+        for dup, orig, reason in FLAGGED_DUPLICATES:
+            print(f"  - {dup} (matches {orig}: {reason})")
     else:
         print('\nOrganization completed with errors!')
 
