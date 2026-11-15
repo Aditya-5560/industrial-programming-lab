@@ -36,42 +36,30 @@ COMPARTMENTS = [
 ]
 
 ORGANIZATION_PLAN = [
-    # C++ Programs (Module 01 - Logic Building)
-    ('Assignment11-1.cpp', '01-logic-building/cpp/27-range-display-inclusive-sequence.cpp'),
-    ('Assignment11-2.cpp', '01-logic-building/cpp/28-range-display-even-numbers.cpp'),
-    ('Assignment11-3.cpp', '01-logic-building/cpp/29-range-summation-accumulator.cpp'),
-    ('Assignment11-4.cpp', '01-logic-building/cpp/30-range-summation-even-numbers.cpp'),
-    ('Assignment11-5.cpp', '01-logic-building/cpp/31-range-display-reverse-order.cpp'),
-
-    # C Programs (Module 01 - Logic Building)
-    ('Assignment12-2.c', '01-logic-building/c/178-check-digit-zero-presence.c'),
-    ('Assignment12-3.c', '01-logic-building/c/179-count-digit-two-frequency.c'),
-    ('Assignment12-5.c', '01-logic-building/c/180-count-digits-less-than-six.c'),
-    ('Assignment13-1.c', '01-logic-building/c/181-count-even-digits-frequency.c'),
-    ('Assignment13-2.c', '01-logic-building/c/182-count-odd-digits-frequency.c'),
-    ('Assignment13-3.c', '01-logic-building/c/183-count-digits-in-range-three-to-seven.c'),
-    ('Assignment13-4.c', '01-logic-building/c/184-multiplication-of-all-digits.c'),
-    ('Assignment13-5.c', '01-logic-building/c/185-difference-summation-even-odd-digits.c'),
-    ('Assignment14-1.c', '01-logic-building/c/186-multiplication-of-all-factors.c'),
-    ('Assignment14-2.c', '01-logic-building/c/187-display-factors-decreasing-order.c'),
-    ('Assignment14-3.c', '01-logic-building/c/188-display-non-factors.c'),
-    ('Assignment14-4.c', '01-logic-building/c/189-summation-of-non-factors.c'),
-    ('Assignment14-5.c', '01-logic-building/c/190-difference-summation-factors-and-non-factors.c'),
-    ('Assignment15-2.c', '01-logic-building/c/191-check-number-greater-than-hundred.c'),
-    ('Assignment15-3.c', '01-logic-building/c/192-check-two-numbers-equality.c'),
-    ('Assignment15-4.c', '01-logic-building/c/193-multiply-three-numbers-non-zero-filter.c'),
-    ('Assignment15-5.c', '01-logic-building/c/194-calculate-marks-percentage.c'),
-    ('Assignment16-2.c', '01-logic-building/c/195-pattern-grid-alternating-case-alphabet.c'),
-    ('Assignment16-4.c', '01-logic-building/c/196-pattern-grid-reverse-row-numbers.c'),
-    ('Assignment16-5.c', '01-logic-building/c/197-pattern-grid-continuous-linear-numbers.c'),
+    # C Programs (Module 01 - Logic Building: 2D Grids and Matrix Patterns)
+    ('Assignment17-1.c', '01-logic-building/c/198-pattern-grid-cyclic-digits-one-to-nine.c'),
+    ('Assignment17-2.c', '01-logic-building/c/199-pattern-grid-alternating-even-odd-rows.c'),
+    ('Assignment17-3.c', '01-logic-building/c/200-pattern-grid-alternating-alphabet-numeric-rows.c'),
+    ('Assignment17-4.c', '01-logic-building/c/201-pattern-grid-alternating-positive-negative-rows.c'),
+    ('Assignment17-5.c', '01-logic-building/c/202-pattern-grid-row-offset-sequential-numbers.c'),
+    ('Assignment18-1.c', '01-logic-building/c/203-pattern-matrix-lower-triangular-symbol-partition.c'),
+    ('Assignment18-2.c', '01-logic-building/c/204-pattern-matrix-anti-diagonal-triangular-partition.c'),
+    ('Assignment18-4.c', '01-logic-building/c/205-pattern-matrix-border-perimeter-frame-symbol.c'),
+    ('Assignment18-5.c', '01-logic-building/c/206-pattern-matrix-border-perimeter-numbered-frame.c'),
+    ('Assignment19-1.c', '01-logic-building/c/207-pattern-triangle-lower-half-pyramid.c'),
+    ('Assignment19-2.c', '01-logic-building/c/208-pattern-triangle-inverted-half-pyramid.c'),
+    ('Assignment19-4.c', '01-logic-building/c/209-pattern-matrix-border-frame-main-diagonal.c'),
+    ('Assignment19-5.c', '01-logic-building/c/210-pattern-matrix-upper-triangular-indented-numbers.c'),
+    ('Assignment20-1.c', '01-logic-building/c/211-pattern-matrix-anti-diagonal-single-symbol.c'),
+    ('Assignment20-2.c', '01-logic-building/c/212-pattern-matrix-anti-diagonal-three-way-partition.c'),
+    ('Assignment20-3.c', '01-logic-building/c/213-pattern-matrix-border-frame-anti-diagonal.c'),
+    ('Assignment20-4.c', '01-logic-building/c/214-pattern-matrix-border-anti-diagonal-three-way-interior.c'),
+    ('Assignment20-5.c', '01-logic-building/c/215-pattern-matrix-border-frame-diagonal-numbers.c'),
 ]
 
 FLAGGED_DUPLICATES = [
-    ('Assignment12-1.c', '01-logic-building/c/85-display-digits-negative-input-filter.c', 'Identical digit extraction while loop with negative filter printing iNo % 10'),
-    ('Assignment12-4.c', 'Assignment12-3.c', 'Exact functional duplicate of digit counting loop, only differing by comparing digit 4 vs 2'),
-    ('Assignment15-1.c', '03-strings/c/09-string-input-scanf-space-delimiter.c', 'Identical single-word string input via scanf and printf display'),
-    ('Assignment16-1.c', '01-logic-building/c/167-pattern-grid-column-incrementing-characters.c', 'Identical nested loops printing A B C D across all rows'),
-    ('Assignment16-3.c', '01-logic-building/c/166-pattern-grid-row-incrementing-characters.c', 'Identical nested loops printing A A A A, B B B B, C C C C across rows'),
+    ('Assignment18-3.c', '01-logic-building/c/168-pattern-matrix-diagonal-symbol.c', 'Exact functional duplicate of main diagonal symbol with identical control flow and symbols ($ on diagonal, * elsewhere)'),
+    ('Assignment19-3.c', '01-logic-building/c/171-pattern-matrix-triangular-three-way-partition.c', 'Exact functional duplicate of 3-way triangular partition (diagonal, upper triangle, lower triangle)'),
 ]
 
 def sha256_of(path):
