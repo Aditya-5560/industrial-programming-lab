@@ -36,31 +36,20 @@ COMPARTMENTS = [
 ]
 
 ORGANIZATION_PLAN = [
-    # C Programs (Module 01 - Logic Building: 2D Grids and Matrix Patterns)
-    ('Assignment17-1.c', '01-logic-building/c/198-pattern-grid-cyclic-digits-one-to-nine.c'),
-    ('Assignment17-2.c', '01-logic-building/c/199-pattern-grid-alternating-even-odd-rows.c'),
-    ('Assignment17-3.c', '01-logic-building/c/200-pattern-grid-alternating-alphabet-numeric-rows.c'),
-    ('Assignment17-4.c', '01-logic-building/c/201-pattern-grid-alternating-positive-negative-rows.c'),
-    ('Assignment17-5.c', '01-logic-building/c/202-pattern-grid-row-offset-sequential-numbers.c'),
-    ('Assignment18-1.c', '01-logic-building/c/203-pattern-matrix-lower-triangular-symbol-partition.c'),
-    ('Assignment18-2.c', '01-logic-building/c/204-pattern-matrix-anti-diagonal-triangular-partition.c'),
-    ('Assignment18-4.c', '01-logic-building/c/205-pattern-matrix-border-perimeter-frame-symbol.c'),
-    ('Assignment18-5.c', '01-logic-building/c/206-pattern-matrix-border-perimeter-numbered-frame.c'),
-    ('Assignment19-1.c', '01-logic-building/c/207-pattern-triangle-lower-half-pyramid.c'),
-    ('Assignment19-2.c', '01-logic-building/c/208-pattern-triangle-inverted-half-pyramid.c'),
-    ('Assignment19-4.c', '01-logic-building/c/209-pattern-matrix-border-frame-main-diagonal.c'),
-    ('Assignment19-5.c', '01-logic-building/c/210-pattern-matrix-upper-triangular-indented-numbers.c'),
-    ('Assignment20-1.c', '01-logic-building/c/211-pattern-matrix-anti-diagonal-single-symbol.c'),
-    ('Assignment20-2.c', '01-logic-building/c/212-pattern-matrix-anti-diagonal-three-way-partition.c'),
-    ('Assignment20-3.c', '01-logic-building/c/213-pattern-matrix-border-frame-anti-diagonal.c'),
-    ('Assignment20-4.c', '01-logic-building/c/214-pattern-matrix-border-anti-diagonal-three-way-interior.c'),
-    ('Assignment20-5.c', '01-logic-building/c/215-pattern-matrix-border-frame-diagonal-numbers.c'),
+    # Go Programs (Module 01 - Logic Building: 2D Grids and 1D Patterns)
+    ('Assignment21-1.go', '01-logic-building/go/01-pattern-grid-asterisks.go'),
+    ('Assignment21-2.go', '01-logic-building/go/02-pattern-grid-ascending-column-numbers.go'),
+    ('Assignment21-3.go', '01-logic-building/go/03-pattern-grid-descending-column-numbers.go'),
+    ('Assignment21-4.go', '01-logic-building/go/04-pattern-grid-alternating-columns-symbols.go'),
+    ('Assignment21-5.go', '01-logic-building/go/05-pattern-grid-constant-row-numbers.go'),
+    ('Assignment22-1.go', '01-logic-building/go/06-pattern-linear-alphabet-sequence.go'),
+    ('Assignment22-2.go', '01-logic-building/go/07-pattern-interleaved-reverse-number-hash.go'),
+    ('Assignment22-3.go', '01-logic-building/go/08-pattern-interleaved-number-asterisk.go'),
+    ('Assignment22-4.go', '01-logic-building/go/09-pattern-triple-interleaved-hash-number-asterisk.go'),
+    ('Assignment22-5.go', '01-logic-building/go/10-pattern-linear-even-stepping-sequence.go'),
 ]
 
-FLAGGED_DUPLICATES = [
-    ('Assignment18-3.c', '01-logic-building/c/168-pattern-matrix-diagonal-symbol.c', 'Exact functional duplicate of main diagonal symbol with identical control flow and symbols ($ on diagonal, * elsewhere)'),
-    ('Assignment19-3.c', '01-logic-building/c/171-pattern-matrix-triangular-three-way-partition.c', 'Exact functional duplicate of 3-way triangular partition (diagonal, upper triangle, lower triangle)'),
-]
+FLAGGED_DUPLICATES = []
 
 def sha256_of(path):
     with open(path, 'rb') as f:
@@ -68,13 +57,14 @@ def sha256_of(path):
 
 def audit_counts():
     counts = {}
-    totals = {'c': 0, 'cpp': 0, 'java': 0, 'js': 0, 'total': 0}
+    totals = {'c': 0, 'cpp': 0, 'java': 0, 'js': 0, 'go': 0, 'total': 0}
     for comp in COMPARTMENTS:
         comp_dir = os.path.join(REPO_ROOT, comp)
         c_cnt = 0
         cpp_cnt = 0
         java_cnt = 0
         js_cnt = 0
+        go_cnt = 0
         if os.path.exists(comp_dir):
             for root, _, files in os.walk(comp_dir):
                 for f in files:
@@ -88,18 +78,22 @@ def audit_counts():
                         java_cnt += 1
                     elif f.endswith('.js'):
                         js_cnt += 1
-        comp_total = c_cnt + cpp_cnt + java_cnt + js_cnt
+                    elif f.endswith('.go'):
+                        go_cnt += 1
+        comp_total = c_cnt + cpp_cnt + java_cnt + js_cnt + go_cnt
         counts[comp] = {
             'c': c_cnt,
             'cpp': cpp_cnt,
             'java': java_cnt,
             'js': js_cnt,
+            'go': go_cnt,
             'total': comp_total
         }
         totals['c'] += c_cnt
         totals['cpp'] += cpp_cnt
         totals['java'] += java_cnt
         totals['js'] += js_cnt
+        totals['go'] += go_cnt
         totals['total'] += comp_total
     return counts, totals
 
@@ -116,6 +110,9 @@ def check_syntax(path):
     elif path.endswith('.js'):
         res = subprocess.run(['node', '--check', path], capture_output=True, text=True)
         return res.returncode == 0, res.stderr.strip()
+    elif path.endswith('.go'):
+        res = subprocess.run(['go', 'vet', path], capture_output=True, text=True)
+        return res.returncode == 0, res.stderr.strip()
     return True, ''
 
 def update_progress_md(counts, totals):
@@ -129,8 +126,8 @@ def update_progress_md(counts, totals):
         content
     )
     content = re.sub(
-        r'\| \*\*Language Breakdown\*\* \| C: \d+ \\\| C\+\+: \d+ \\\| Java: \d+ \\\| JavaScript: \d+ \|',
-        f"| **Language Breakdown** | C: {totals['c']} \\| C++: {totals['cpp']} \\| Java: {totals['java']} \\| JavaScript: {totals['js']} |",
+        r'\| \*\*Language Breakdown\*\* \|.*',
+        f"| **Language Breakdown** | C: {totals['c']} \\| C++: {totals['cpp']} \\| Java: {totals['java']} \\| JavaScript: {totals['js']} \\| Go: {totals['go']} |",
         content
     )
 
@@ -142,23 +139,28 @@ def update_progress_md(counts, totals):
         content
     )
 
-    # Update Module Breakdown table rows
+    # Rebuild Module Breakdown table
+    table_lines = [
+        '| Compartment | C | C++ | Java | JavaScript | Go | Compartment Total |',
+        '|---|---:|---:|---:|---:|---:|---:|'
+    ]
     for comp in COMPARTMENTS:
         c = counts[comp]
         num = comp[:2]
-        pattern = rf'\| {num}\.\s+([^|]+)\s+\|\s+\d+\s+\|\s+\d+\s+\|\s+\d+\s+\|\s+\d+\s+\|\s+\d+\s+\|'
-        m = re.search(pattern, content)
-        if m:
-            comp_name = m.group(1).strip()
-            new_row = f"| {num}. {comp_name} | {c['c']} | {c['cpp']} | {c['java']} | {c['js']} | {c['total']} |"
-            content = content[:m.start()] + new_row + content[m.end():]
-
-    # Update Overall Total row
-    content = re.sub(
-        r'\| \*\*Overall Total\*\* \| \*\*\d+\*\* \| \*\*\d+\*\* \| \*\*\d+\*\* \| \*\*\d+\*\* \| \*\*\d+\*\* \|',
-        f"| **Overall Total** | **{totals['c']}** | **{totals['cpp']}** | **{totals['java']}** | **{totals['js']}** | **{totals['total']}** |",
-        content
+        name = comp[3:].replace('-', ' ').title()
+        table_lines.append(
+            f"| {num}. {name} | {c['c']} | {c['cpp']} | {c['java']} | {c['js']} | {c['go']} | {c['total']} |"
+        )
+    table_lines.append(
+        f"| **Overall Total** | **{totals['c']}** | **{totals['cpp']}** | **{totals['java']}** | **{totals['js']}** | **{totals['go']}** | **{totals['total']}** |"
     )
+    new_table_str = '\n'.join(table_lines)
+
+    # Replace old table in content
+    # Find between "## Module Breakdown\n\n" and "\n\n---"
+    pattern = r'(## Module Breakdown\n\n)\| Compartment \|.+?\| \*\*Overall Total\*\* \|.+?\|\n\n---'
+    replacement = f"\\1{new_table_str}\n\n---"
+    content = re.sub(pattern, replacement, content, flags=re.DOTALL)
 
     with open(PROGRESS_FILE, 'w') as f:
         f.write(content)
@@ -197,23 +199,20 @@ def cmd_organize():
         counts, totals = audit_counts()
         update_progress_md(counts, totals)
         print('\nUpdated PROGRESS.md successfully.')
-        print(f"Total Programs: {totals['total']} (C: {totals['c']}, C++: {totals['cpp']}, Java: {totals['java']}, JS: {totals['js']})")
-        print(f"\nRetained {len(FLAGGED_DUPLICATES)} flagged duplicate(s) in daily-inbox per Section 8:")
-        for dup, orig, reason in FLAGGED_DUPLICATES:
-            print(f"  - {dup} (matches {orig}: {reason})")
+        print(f"Total Programs: {totals['total']} (C: {totals['c']}, C++: {totals['cpp']}, Java: {totals['java']}, JS: {totals['js']}, Go: {totals['go']})")
     else:
         print('\nOrganization completed with errors!')
 
 def cmd_audit():
     counts, totals = audit_counts()
-    print('| Compartment | C | C++ | Java | JavaScript | Compartment Total |')
-    print('|---|---:|---:|---:|---:|---:|')
+    print('| Compartment | C | C++ | Java | JavaScript | Go | Compartment Total |')
+    print('|---|---:|---:|---:|---:|---:|---:|')
     for comp in COMPARTMENTS:
         c = counts[comp]
         name = comp[3:].replace('-', ' ').title()
-        print(f"| {comp[:2]}. {name} | {c['c']} | {c['cpp']} | {c['java']} | {c['js']} | {c['total']} |")
-    print(f"| **Overall Total** | **{totals['c']}** | **{totals['cpp']}** | **{totals['java']}** | **{totals['js']}** | **{totals['total']}** |")
-    print(f"\nSummary: C: {totals['c']} | C++: {totals['cpp']} | Java: {totals['java']} | JavaScript: {totals['js']} (Total: {totals['total']})")
+        print(f"| {comp[:2]}. {name} | {c['c']} | {c['cpp']} | {c['java']} | {c['js']} | {c['go']} | {c['total']} |")
+    print(f"| **Overall Total** | **{totals['c']}** | **{totals['cpp']}** | **{totals['java']}** | **{totals['js']}** | **{totals['go']}** | **{totals['total']}** |")
+    print(f"\nSummary: C: {totals['c']} | C++: {totals['cpp']} | Java: {totals['java']} | JavaScript: {totals['js']} | Go: {totals['go']} (Total: {totals['total']})")
 
 def cmd_status():
     if not os.path.exists(INBOX):
