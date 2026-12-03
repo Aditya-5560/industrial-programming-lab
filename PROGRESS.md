@@ -9,10 +9,10 @@ This document tracks progress across the 16 modules in the **Logic Building with
 
 | Metric | Value |
 |---|---|
-| **Total Programs Completed** | **396** |
-| **Language Breakdown** | C: 265 \| C++: 41 \| Java: 46 \| JavaScript: 34 \| Go: 10 |
-| **Modules Started** | **6 / 16** |
-| **Current Active Module** | 01. Logic Building, 02. Arrays & Matrices, 03. Strings, 04. Bit Manipulation, 06. Structures & Generic Programming, 10. Core Java |
+| **Total Programs Completed** | **422** |
+| **Language Breakdown** | C: 285 \| C++: 47 \| Java: 46 \| JavaScript: 34 \| Go: 10 |
+| **Modules Started** | **7 / 16** |
+| **Current Active Module** | 01. Logic Building, 02. Arrays & Matrices, 03. Strings, 04. Bit Manipulation, 05. Memory Management, 06. Structures & Generic Programming, 10. Core Java |
 
 ---
 
@@ -21,10 +21,10 @@ This document tracks progress across the 16 modules in the **Logic Building with
 | Compartment | C | C++ | Java | JavaScript | Go | Compartment Total |
 |---|---:|---:|---:|---:|---:|---:|
 | 01. Logic Building | 215 | 31 | 31 | 30 | 10 | 317 |
-| 02. Arrays And Matrices | 0 | 0 | 0 | 4 | 0 | 4 |
+| 02. Arrays And Matrices | 11 | 4 | 0 | 4 | 0 | 19 |
 | 03. Strings | 39 | 0 | 0 | 0 | 0 | 39 |
 | 04. Bit Manipulation | 11 | 0 | 0 | 0 | 0 | 11 |
-| 05. Memory Management | 0 | 0 | 0 | 0 | 0 | 0 |
+| 05. Memory Management | 9 | 2 | 0 | 0 | 0 | 11 |
 | 06. Structures And Generic Programming | 0 | 10 | 0 | 0 | 0 | 10 |
 | 07. Recursion | 0 | 0 | 0 | 0 | 0 | 0 |
 | 08. Data Structure Implementation | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -36,7 +36,7 @@ This document tracks progress across the 16 modules in the **Logic Building with
 | 14. Multithreading | 0 | 0 | 0 | 0 | 0 | 0 |
 | 15. Object Oriented Design | 0 | 0 | 0 | 0 | 0 | 0 |
 | 16. Design Patterns And Lld | 0 | 0 | 0 | 0 | 0 | 0 |
-| **Overall Total** | **265** | **41** | **46** | **34** | **10** | **396** |
+| **Overall Total** | **285** | **47** | **46** | **34** | **10** | **422** |
 
 ---
 
@@ -59,3 +59,5 @@ This document tracks progress across the 16 modules in the **Logic Building with
 | 2026-11-14 | 01. Logic Building | 25 | `7f9a1fd` |
 | 2026-11-15 | 01. Logic Building | 18 | `ca9494e` |
 | 2026-11-16 | 01. Logic Building | 10 | `997e45d` |
+| 2026-12-03 | 02. Arrays & Matrices | 15 | `2e74d20` |
+| 2026-12-03 | 05. Memory Management | 11 | `6766447` |
