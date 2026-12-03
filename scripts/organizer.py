@@ -36,17 +36,39 @@ COMPARTMENTS = [
 ]
 
 ORGANIZATION_PLAN = [
-    # Go Programs (Module 01 - Logic Building: 2D Grids and 1D Patterns)
-    ('Assignment21-1.go', '01-logic-building/go/01-pattern-grid-asterisks.go'),
-    ('Assignment21-2.go', '01-logic-building/go/02-pattern-grid-ascending-column-numbers.go'),
-    ('Assignment21-3.go', '01-logic-building/go/03-pattern-grid-descending-column-numbers.go'),
-    ('Assignment21-4.go', '01-logic-building/go/04-pattern-grid-alternating-columns-symbols.go'),
-    ('Assignment21-5.go', '01-logic-building/go/05-pattern-grid-constant-row-numbers.go'),
-    ('Assignment22-1.go', '01-logic-building/go/06-pattern-linear-alphabet-sequence.go'),
-    ('Assignment22-2.go', '01-logic-building/go/07-pattern-interleaved-reverse-number-hash.go'),
-    ('Assignment22-3.go', '01-logic-building/go/08-pattern-interleaved-number-asterisk.go'),
-    ('Assignment22-4.go', '01-logic-building/go/09-pattern-triple-interleaved-hash-number-asterisk.go'),
-    ('Assignment22-5.go', '01-logic-building/go/10-pattern-linear-even-stepping-sequence.go'),
+    # C Programs (Module 02 - Arrays & Matrices)
+    ('Program301.c', '02-arrays-and-matrices/c/01-array-initialization-unrolled-display.c'),
+    ('Program302.c', '02-arrays-and-matrices/c/02-array-traversal-for-loop.c'),
+    ('Program303.c', '02-arrays-and-matrices/c/03-array-unrolled-input-and-loop-display.c'),
+    ('Program304.c', '02-arrays-and-matrices/c/04-array-loop-input-and-display.c'),
+    ('Program305.c', '02-arrays-and-matrices/c/05-float-array-input-and-display.c'),
+    ('Program320.c', '02-arrays-and-matrices/c/06-array-display-helper-function.c'),
+    ('Program326.c', '02-arrays-and-matrices/c/07-dynamic-array-display-helper-function.c'),
+    ('Program327.c', '02-arrays-and-matrices/c/08-dynamic-array-summation.c'),
+    ('Program328.c', '02-arrays-and-matrices/c/09-dynamic-array-average-integer-division-flaw.c'),
+    ('Program329.c', '02-arrays-and-matrices/c/10-dynamic-array-average-post-division-cast-flaw.c'),
+    ('Program330.c', '02-arrays-and-matrices/c/11-dynamic-array-average-float-typecasting.c'),
+
+    # C++ Programs (Module 02 - Arrays & Matrices)
+    ('Program331.cpp', '02-arrays-and-matrices/cpp/01-array-initialization-and-traversal.cpp'),
+    ('Program332.cpp', '02-arrays-and-matrices/cpp/02-array-user-input-and-display.cpp'),
+    ('Program335.cpp', '02-arrays-and-matrices/cpp/03-dynamic-array-input-and-display.cpp'),
+    ('Program336.cpp', '02-arrays-and-matrices/cpp/04-dynamic-array-summation-and-average.cpp'),
+
+    # C Programs (Module 05 - Memory Management)
+    ('Program306.c', '05-memory-management/c/01-array-memory-size-sizeof.c'),
+    ('Program307.c', '05-memory-management/c/02-array-base-address-equivalence-decimal.c'),
+    ('Program308.c', '05-memory-management/c/03-array-base-address-equivalence-hexadecimal.c'),
+    ('Program309.c', '05-memory-management/c/04-array-pointer-decay-function-argument.c'),
+    ('Program321.c', '05-memory-management/c/05-malloc-fixed-allocation.c'),
+    ('Program322.c', '05-memory-management/c/06-malloc-dynamic-user-size.c'),
+    ('Program323.c', '05-memory-management/c/07-malloc-and-free-lifecycle.c'),
+    ('Program324.c', '05-memory-management/c/08-malloc-populate-input-and-free.c'),
+    ('Program325.c', '05-memory-management/c/09-malloc-input-display-and-free.c'),
+
+    # C++ Programs (Module 05 - Memory Management)
+    ('Program333.cpp', '05-memory-management/cpp/01-dynamic-array-scalar-delete-flaw.cpp'),
+    ('Program334.cpp', '05-memory-management/cpp/02-dynamic-array-bracket-delete-deallocation.cpp'),
 ]
 
 FLAGGED_DUPLICATES = []
