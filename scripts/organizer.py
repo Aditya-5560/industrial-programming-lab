@@ -36,39 +36,30 @@ COMPARTMENTS = [
 ]
 
 ORGANIZATION_PLAN = [
-    # C Programs (Module 02 - Arrays & Matrices)
-    ('Program301.c', '02-arrays-and-matrices/c/01-array-initialization-unrolled-display.c'),
-    ('Program302.c', '02-arrays-and-matrices/c/02-array-traversal-for-loop.c'),
-    ('Program303.c', '02-arrays-and-matrices/c/03-array-unrolled-input-and-loop-display.c'),
-    ('Program304.c', '02-arrays-and-matrices/c/04-array-loop-input-and-display.c'),
-    ('Program305.c', '02-arrays-and-matrices/c/05-float-array-input-and-display.c'),
-    ('Program320.c', '02-arrays-and-matrices/c/06-array-display-helper-function.c'),
-    ('Program326.c', '02-arrays-and-matrices/c/07-dynamic-array-display-helper-function.c'),
-    ('Program327.c', '02-arrays-and-matrices/c/08-dynamic-array-summation.c'),
-    ('Program328.c', '02-arrays-and-matrices/c/09-dynamic-array-average-integer-division-flaw.c'),
-    ('Program329.c', '02-arrays-and-matrices/c/10-dynamic-array-average-post-division-cast-flaw.c'),
-    ('Program330.c', '02-arrays-and-matrices/c/11-dynamic-array-average-float-typecasting.c'),
+    # Java Programs (Module 02 - Arrays & Matrices)
+    ('Program337.java', '02-arrays-and-matrices/java/ArrayInitializationUnrolledDisplay.java', 'Program337'),
+    ('Program338.java', '02-arrays-and-matrices/java/ArrayLengthPropertyDisplay.java', 'Program338'),
+    ('Program339.java', '02-arrays-and-matrices/java/ArrayTraversalFixedLoop.java', 'Program339'),
+    ('Program340.java', '02-arrays-and-matrices/java/ArrayTraversalUsingLengthProperty.java', 'Program340'),
+    ('Program341.java', '02-arrays-and-matrices/java/ArrayStaticSizeSyntaxFlaw.java', 'Program341'),
+    ('Program342.java', '02-arrays-and-matrices/java/ArrayFixedAllocationWithInput.java', 'Program342'),
+    ('Program343.java', '02-arrays-and-matrices/java/DynamicArrayInputAndDisplay.java', 'Program343'),
+    ('Program344.java', '02-arrays-and-matrices/java/DynamicArrayInputWithGarbageCollection.java', 'Program343'),
+    ('Program345.java', '02-arrays-and-matrices/java/DynamicArraySummation.java', 'Program345'),
+    ('Program346.java', '02-arrays-and-matrices/java/DynamicArraySummationAndAverage.java', 'Program345'),
+    ('Program356.java', '02-arrays-and-matrices/java/ArrayWrapperClassAcceptAndDisplay.java', 'Program356'),
+    ('Program357.java', '02-arrays-and-matrices/java/ArrayWrapperClassSummationAndAverage.java', 'Program356'),
 
     # C++ Programs (Module 02 - Arrays & Matrices)
-    ('Program331.cpp', '02-arrays-and-matrices/cpp/01-array-initialization-and-traversal.cpp'),
-    ('Program332.cpp', '02-arrays-and-matrices/cpp/02-array-user-input-and-display.cpp'),
-    ('Program335.cpp', '02-arrays-and-matrices/cpp/03-dynamic-array-input-and-display.cpp'),
-    ('Program336.cpp', '02-arrays-and-matrices/cpp/04-dynamic-array-summation-and-average.cpp'),
-
-    # C Programs (Module 05 - Memory Management)
-    ('Program306.c', '05-memory-management/c/01-array-memory-size-sizeof.c'),
-    ('Program307.c', '05-memory-management/c/02-array-base-address-equivalence-decimal.c'),
-    ('Program308.c', '05-memory-management/c/03-array-base-address-equivalence-hexadecimal.c'),
-    ('Program309.c', '05-memory-management/c/04-array-pointer-decay-function-argument.c'),
-    ('Program321.c', '05-memory-management/c/05-malloc-fixed-allocation.c'),
-    ('Program322.c', '05-memory-management/c/06-malloc-dynamic-user-size.c'),
-    ('Program323.c', '05-memory-management/c/07-malloc-and-free-lifecycle.c'),
-    ('Program324.c', '05-memory-management/c/08-malloc-populate-input-and-free.c'),
-    ('Program325.c', '05-memory-management/c/09-malloc-input-display-and-free.c'),
-
-    # C++ Programs (Module 05 - Memory Management)
-    ('Program333.cpp', '05-memory-management/cpp/01-dynamic-array-scalar-delete-flaw.cpp'),
-    ('Program334.cpp', '05-memory-management/cpp/02-dynamic-array-bracket-delete-deallocation.cpp'),
+    ('Program347.cpp', '02-arrays-and-matrices/cpp/05-array-wrapper-class-constructor-destructor.cpp'),
+    ('Program348.cpp', '02-arrays-and-matrices/cpp/06-array-wrapper-constructor-destructor-trace.cpp'),
+    ('Program349.cpp', '02-arrays-and-matrices/cpp/07-array-wrapper-dynamic-allocation-missing-delete-flaw.cpp'),
+    ('Program350.cpp', '02-arrays-and-matrices/cpp/08-array-wrapper-dynamic-allocation-and-delete.cpp'),
+    ('Program351.cpp', '02-arrays-and-matrices/cpp/09-array-wrapper-accept-and-display-methods.cpp'),
+    ('Program352.cpp', '02-arrays-and-matrices/cpp/10-array-wrapper-dynamic-user-size.cpp'),
+    ('Program353.cpp', '02-arrays-and-matrices/cpp/11-array-wrapper-private-encapsulation.cpp'),
+    ('Program354.cpp', '02-arrays-and-matrices/cpp/12-array-wrapper-summation-and-average-methods.cpp'),
+    ('Program355.cpp', '02-arrays-and-matrices/cpp/13-array-wrapper-multiple-stack-objects.cpp'),
 ]
 
 FLAGGED_DUPLICATES = []
@@ -192,7 +183,11 @@ def cmd_organize():
     all_ok = True
     results = []
 
-    for src_name, dst_rel in ORGANIZATION_PLAN:
+    for item in ORGANIZATION_PLAN:
+        src_name = item[0]
+        dst_rel = item[1]
+        old_cls = item[2] if len(item) > 2 else None
+
         src_path = os.path.join(INBOX, src_name)
         dst_path = os.path.join(REPO_ROOT, dst_rel)
 
@@ -201,21 +196,40 @@ def cmd_organize():
             all_ok = False
             continue
 
-        src_hash = sha256_of(src_path)
         os.makedirs(os.path.dirname(dst_path), exist_ok=True)
-        shutil.copy2(src_path, dst_path)
-        dst_hash = sha256_of(dst_path)
+        if old_cls:
+            new_cls = os.path.splitext(os.path.basename(dst_rel))[0]
+            with open(src_path, 'rb') as f:
+                raw = f.read()
+            pattern = b'class ' + old_cls.encode('utf-8')
+            if pattern not in raw:
+                print(f'FAIL: Class identifier "class {old_cls}" not found in {src_name}')
+                all_ok = False
+                continue
+            updated = raw.replace(pattern, b'class ' + new_cls.encode('utf-8'), 1)
+            with open(dst_path, 'wb') as f:
+                f.write(updated)
+            # Verify round-trip restoration matches original hash
+            if hashlib.sha256(updated.replace(b'class ' + new_cls.encode('utf-8'), pattern, 1)).hexdigest() != hashlib.sha256(raw).hexdigest():
+                print(f'FAIL: Verification hash mismatch for {src_name}')
+                all_ok = False
+                continue
+        else:
+            src_hash = sha256_of(src_path)
+            shutil.copy2(src_path, dst_path)
+            dst_hash = sha256_of(dst_path)
 
-        if src_hash != dst_hash:
-            print(f'FAIL: Hash mismatch for {src_name}')
-            all_ok = False
-            continue
+            if src_hash != dst_hash:
+                print(f'FAIL: Hash mismatch for {src_name}')
+                all_ok = False
+                continue
 
         ok, err = check_syntax(dst_path)
         status = 'COMPILES' if ok else 'FLAW/ERROR'
         results.append((src_name, dst_rel, status))
         os.remove(src_path)
-        print(f'OK: {src_name} -> {dst_rel} [{status}]')
+        rename_note = f' (class {old_cls} -> {os.path.splitext(os.path.basename(dst_rel))[0]})' if old_cls else ''
+        print(f'OK: {src_name} -> {dst_rel}{rename_note} [{status}]')
 
     if all_ok:
         counts, totals = audit_counts()
