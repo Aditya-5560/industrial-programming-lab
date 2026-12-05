@@ -9,10 +9,10 @@ This document tracks progress across the 16 modules in the **Logic Building with
 
 | Metric | Value |
 |---|---|
-| **Total Programs Completed** | **443** |
-| **Language Breakdown** | C: 285 \| C++: 56 \| Java: 58 \| JavaScript: 34 \| Go: 10 |
-| **Modules Started** | **7 / 16** |
-| **Current Active Module** | 01. Logic Building, 02. Arrays & Matrices, 03. Strings, 04. Bit Manipulation, 05. Memory Management, 06. Structures & Generic Programming, 10. Core Java |
+| **Total Programs Completed** | **471** |
+| **Language Breakdown** | C: 313 \| C++: 56 \| Java: 58 \| JavaScript: 34 \| Go: 10 |
+| **Modules Started** | **8 / 16** |
+| **Current Active Module** | 01. Logic Building, 02. Arrays & Matrices, 03. Strings, 04. Bit Manipulation, 05. Memory Management, 06. Structures & Generic Programming, 09. Searching & Sorting, 10. Core Java |
 
 ---
 
@@ -21,14 +21,14 @@ This document tracks progress across the 16 modules in the **Logic Building with
 | Compartment | C | C++ | Java | JavaScript | Go | Compartment Total |
 |---|---:|---:|---:|---:|---:|---:|
 | 01. Logic Building | 215 | 31 | 31 | 30 | 10 | 317 |
-| 02. Arrays And Matrices | 11 | 13 | 12 | 4 | 0 | 40 |
+| 02. Arrays And Matrices | 26 | 13 | 12 | 4 | 0 | 55 |
 | 03. Strings | 39 | 0 | 0 | 0 | 0 | 39 |
 | 04. Bit Manipulation | 11 | 0 | 0 | 0 | 0 | 11 |
-| 05. Memory Management | 9 | 2 | 0 | 0 | 0 | 11 |
+| 05. Memory Management | 13 | 2 | 0 | 0 | 0 | 15 |
 | 06. Structures And Generic Programming | 0 | 10 | 0 | 0 | 0 | 10 |
 | 07. Recursion | 0 | 0 | 0 | 0 | 0 | 0 |
 | 08. Data Structure Implementation | 0 | 0 | 0 | 0 | 0 | 0 |
-| 09. Searching And Sorting | 0 | 0 | 0 | 0 | 0 | 0 |
+| 09. Searching And Sorting | 9 | 0 | 0 | 0 | 0 | 9 |
 | 10. Core Java | 0 | 0 | 15 | 0 | 0 | 15 |
 | 11. Java Collections | 0 | 0 | 0 | 0 | 0 | 0 |
 | 12. File And System Programming | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -36,7 +36,7 @@ This document tracks progress across the 16 modules in the **Logic Building with
 | 14. Multithreading | 0 | 0 | 0 | 0 | 0 | 0 |
 | 15. Object Oriented Design | 0 | 0 | 0 | 0 | 0 | 0 |
 | 16. Design Patterns And Lld | 0 | 0 | 0 | 0 | 0 | 0 |
-| **Overall Total** | **285** | **56** | **58** | **34** | **10** | **443** |
+| **Overall Total** | **313** | **56** | **58** | **34** | **10** | **471** |
 
 ---
 
@@ -63,3 +63,6 @@ This document tracks progress across the 16 modules in the **Logic Building with
 | 2026-12-03 | 05. Memory Management | 11 | `6766447` |
 | 2026-12-04 | 02. Arrays & Matrices | 12 | `af53af4` |
 | 2026-12-04 | 02. Arrays & Matrices | 9 | `868b51b` |
+| 2026-12-05 | 05. Memory Management | 4 | `23e6a59` |
+| 2026-12-05 | 09. Searching & Sorting | 9 | `0c56e8d` |
+| 2026-12-05 | 02. Arrays & Matrices | 15 | `075fdfa` |
