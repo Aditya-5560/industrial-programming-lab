@@ -36,33 +36,44 @@ COMPARTMENTS = [
 ]
 
 ORGANIZATION_PLAN = [
-    # Java Programs (Module 02 - Arrays & Matrices)
-    ('Program337.java', '02-arrays-and-matrices/java/ArrayInitializationUnrolledDisplay.java', 'Program337'),
-    ('Program338.java', '02-arrays-and-matrices/java/ArrayLengthPropertyDisplay.java', 'Program338'),
-    ('Program339.java', '02-arrays-and-matrices/java/ArrayTraversalFixedLoop.java', 'Program339'),
-    ('Program340.java', '02-arrays-and-matrices/java/ArrayTraversalUsingLengthProperty.java', 'Program340'),
-    ('Program341.java', '02-arrays-and-matrices/java/ArrayStaticSizeSyntaxFlaw.java', 'Program341'),
-    ('Program342.java', '02-arrays-and-matrices/java/ArrayFixedAllocationWithInput.java', 'Program342'),
-    ('Program343.java', '02-arrays-and-matrices/java/DynamicArrayInputAndDisplay.java', 'Program343'),
-    ('Program344.java', '02-arrays-and-matrices/java/DynamicArrayInputWithGarbageCollection.java', 'Program343'),
-    ('Program345.java', '02-arrays-and-matrices/java/DynamicArraySummation.java', 'Program345'),
-    ('Program346.java', '02-arrays-and-matrices/java/DynamicArraySummationAndAverage.java', 'Program345'),
-    ('Program356.java', '02-arrays-and-matrices/java/ArrayWrapperClassAcceptAndDisplay.java', 'Program356'),
-    ('Program357.java', '02-arrays-and-matrices/java/ArrayWrapperClassSummationAndAverage.java', 'Program356'),
+    # C Programs (Module 05 - Memory Management)
+    ('program358.c', '05-memory-management/c/10-malloc-null-check-validation.c'),
+    ('program359.c', '05-memory-management/c/11-malloc-null-assignment-bug.c'),
+    ('program360.c', '05-memory-management/c/12-malloc-null-lvalue-assignment-error.c'),
+    ('Program361.c', '05-memory-management/c/13-malloc-yoda-null-check.c'),
 
-    # C++ Programs (Module 02 - Arrays & Matrices)
-    ('Program347.cpp', '02-arrays-and-matrices/cpp/05-array-wrapper-class-constructor-destructor.cpp'),
-    ('Program348.cpp', '02-arrays-and-matrices/cpp/06-array-wrapper-constructor-destructor-trace.cpp'),
-    ('Program349.cpp', '02-arrays-and-matrices/cpp/07-array-wrapper-dynamic-allocation-missing-delete-flaw.cpp'),
-    ('Program350.cpp', '02-arrays-and-matrices/cpp/08-array-wrapper-dynamic-allocation-and-delete.cpp'),
-    ('Program351.cpp', '02-arrays-and-matrices/cpp/09-array-wrapper-accept-and-display-methods.cpp'),
-    ('Program352.cpp', '02-arrays-and-matrices/cpp/10-array-wrapper-dynamic-user-size.cpp'),
-    ('Program353.cpp', '02-arrays-and-matrices/cpp/11-array-wrapper-private-encapsulation.cpp'),
-    ('Program354.cpp', '02-arrays-and-matrices/cpp/12-array-wrapper-summation-and-average-methods.cpp'),
-    ('Program355.cpp', '02-arrays-and-matrices/cpp/13-array-wrapper-multiple-stack-objects.cpp'),
+    # C Programs (Module 09 - Searching & Sorting)
+    ('Program367.c', '09-searching-and-sorting/c/01-linear-search-counter-full-scan.c'),
+    ('Program368.c', '09-searching-and-sorting/c/02-linear-search-counter-early-break.c'),
+    ('Program369.c', '09-searching-and-sorting/c/03-linear-search-index-boundary-check.c'),
+    ('Program370.c', '09-searching-and-sorting/c/04-linear-search-early-return.c'),
+    ('Program371.c', '09-searching-and-sorting/c/05-linear-search-boolean-flag-full-scan.c'),
+    ('Program372.c', '09-searching-and-sorting/c/06-linear-search-boolean-flag-early-break.c'),
+    ('Program373.c', '09-searching-and-sorting/c/07-linear-search-reverse-traversal.c'),
+    ('Program374.c', '09-searching-and-sorting/c/08-linear-search-while-loop.c'),
+    ('Program375.c', '09-searching-and-sorting/c/09-linear-search-bidirectional-two-pointer.c'),
+
+    # C Programs (Module 02 - Arrays & Matrices)
+    ('Program362.c', '02-arrays-and-matrices/c/12-count-even-elements.c'),
+    ('Program363.c', '02-arrays-and-matrices/c/13-count-odd-elements.c'),
+    ('Program364.c', '02-arrays-and-matrices/c/14-count-even-and-odd-elements.c'),
+    ('Program365.c', '02-arrays-and-matrices/c/15-count-frequency-fixed-target.c'),
+    ('Program366.c', '02-arrays-and-matrices/c/16-count-frequency-user-target.c'),
+    ('Program376.c', '02-arrays-and-matrices/c/17-array-maximum-for-header-init.c'),
+    ('Program377.c', '02-arrays-and-matrices/c/18-array-minimum-zero-init-flaw.c'),
+    ('program378.c', '02-arrays-and-matrices/c/19-array-maximum-zero-init-flaw.c'),
+    ('program379.c', '02-arrays-and-matrices/c/20-array-maximum-first-element-init.c'),
+    ('program381.c', '02-arrays-and-matrices/c/21-array-minimum-for-header-init.c'),
+    ('program382.c', '02-arrays-and-matrices/c/22-array-maximum-and-minimum-separate-calls.c'),
+    ('Program383.c', '02-arrays-and-matrices/c/23-array-maxmin-coordinator-case-error.c'),
+    ('Program384.c', '02-arrays-and-matrices/c/24-array-maxmin-dual-loop-case-error.c'),
+    ('Program385.c', '02-arrays-and-matrices/c/25-array-maxmin-single-pass-loop.c'),
+    ('Program386.c', '02-arrays-and-matrices/c/26-array-maxmin-difference.c'),
 ]
 
-FLAGGED_DUPLICATES = []
+FLAGGED_DUPLICATES = [
+    ('program380.c', '02-arrays-and-matrices/c/17-array-maximum-for-header-init.c', 'Identical Maximum logic using for-header initialization (iMax = Arr[0]) and identical dynamic allocation structure'),
+]
 
 def sha256_of(path):
     with open(path, 'rb') as f:
