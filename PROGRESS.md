@@ -9,8 +9,8 @@ This document tracks progress across the 16 modules in the **Logic Building with
 
 | Metric | Value |
 |---|---|
-| **Total Programs Completed** | **471** |
-| **Language Breakdown** | C: 313 \| C++: 56 \| Java: 58 \| JavaScript: 34 \| Go: 10 |
+| **Total Programs Completed** | **485** |
+| **Language Breakdown** | C: 327 \| C++: 56 \| Java: 58 \| JavaScript: 34 \| Go: 10 |
 | **Modules Started** | **8 / 16** |
 | **Current Active Module** | 01. Logic Building, 02. Arrays & Matrices, 03. Strings, 04. Bit Manipulation, 05. Memory Management, 06. Structures & Generic Programming, 09. Searching & Sorting, 10. Core Java |
 
@@ -21,8 +21,8 @@ This document tracks progress across the 16 modules in the **Logic Building with
 | Compartment | C | C++ | Java | JavaScript | Go | Compartment Total |
 |---|---:|---:|---:|---:|---:|---:|
 | 01. Logic Building | 215 | 31 | 31 | 30 | 10 | 317 |
-| 02. Arrays And Matrices | 26 | 13 | 12 | 4 | 0 | 55 |
-| 03. Strings | 39 | 0 | 0 | 0 | 0 | 39 |
+| 02. Arrays And Matrices | 34 | 13 | 12 | 4 | 0 | 63 |
+| 03. Strings | 45 | 0 | 0 | 0 | 0 | 45 |
 | 04. Bit Manipulation | 11 | 0 | 0 | 0 | 0 | 11 |
 | 05. Memory Management | 13 | 2 | 0 | 0 | 0 | 15 |
 | 06. Structures And Generic Programming | 0 | 10 | 0 | 0 | 0 | 10 |
@@ -36,7 +36,7 @@ This document tracks progress across the 16 modules in the **Logic Building with
 | 14. Multithreading | 0 | 0 | 0 | 0 | 0 | 0 |
 | 15. Object Oriented Design | 0 | 0 | 0 | 0 | 0 | 0 |
 | 16. Design Patterns And Lld | 0 | 0 | 0 | 0 | 0 | 0 |
-| **Overall Total** | **313** | **56** | **58** | **34** | **10** | **471** |
+| **Overall Total** | **327** | **56** | **58** | **34** | **10** | **485** |
 
 ---
 
@@ -66,3 +66,5 @@ This document tracks progress across the 16 modules in the **Logic Building with
 | 2026-12-05 | 05. Memory Management | 4 | `23e6a59` |
 | 2026-12-05 | 09. Searching & Sorting | 9 | `0c56e8d` |
 | 2026-12-05 | 02. Arrays & Matrices | 15 | `075fdfa` |
+| 2026-12-06 | 02. Arrays & Matrices | 8 | `5d14f4c` |
+| 2026-12-06 | 03. Strings | 6 | `c22d909` |
