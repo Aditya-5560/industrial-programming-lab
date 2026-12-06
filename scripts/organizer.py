@@ -36,43 +36,31 @@ COMPARTMENTS = [
 ]
 
 ORGANIZATION_PLAN = [
-    # C Programs (Module 05 - Memory Management)
-    ('program358.c', '05-memory-management/c/10-malloc-null-check-validation.c'),
-    ('program359.c', '05-memory-management/c/11-malloc-null-assignment-bug.c'),
-    ('program360.c', '05-memory-management/c/12-malloc-null-lvalue-assignment-error.c'),
-    ('Program361.c', '05-memory-management/c/13-malloc-yoda-null-check.c'),
-
-    # C Programs (Module 09 - Searching & Sorting)
-    ('Program367.c', '09-searching-and-sorting/c/01-linear-search-counter-full-scan.c'),
-    ('Program368.c', '09-searching-and-sorting/c/02-linear-search-counter-early-break.c'),
-    ('Program369.c', '09-searching-and-sorting/c/03-linear-search-index-boundary-check.c'),
-    ('Program370.c', '09-searching-and-sorting/c/04-linear-search-early-return.c'),
-    ('Program371.c', '09-searching-and-sorting/c/05-linear-search-boolean-flag-full-scan.c'),
-    ('Program372.c', '09-searching-and-sorting/c/06-linear-search-boolean-flag-early-break.c'),
-    ('Program373.c', '09-searching-and-sorting/c/07-linear-search-reverse-traversal.c'),
-    ('Program374.c', '09-searching-and-sorting/c/08-linear-search-while-loop.c'),
-    ('Program375.c', '09-searching-and-sorting/c/09-linear-search-bidirectional-two-pointer.c'),
-
     # C Programs (Module 02 - Arrays & Matrices)
-    ('Program362.c', '02-arrays-and-matrices/c/12-count-even-elements.c'),
-    ('Program363.c', '02-arrays-and-matrices/c/13-count-odd-elements.c'),
-    ('Program364.c', '02-arrays-and-matrices/c/14-count-even-and-odd-elements.c'),
-    ('Program365.c', '02-arrays-and-matrices/c/15-count-frequency-fixed-target.c'),
-    ('Program366.c', '02-arrays-and-matrices/c/16-count-frequency-user-target.c'),
-    ('Program376.c', '02-arrays-and-matrices/c/17-array-maximum-for-header-init.c'),
-    ('Program377.c', '02-arrays-and-matrices/c/18-array-minimum-zero-init-flaw.c'),
-    ('program378.c', '02-arrays-and-matrices/c/19-array-maximum-zero-init-flaw.c'),
-    ('program379.c', '02-arrays-and-matrices/c/20-array-maximum-first-element-init.c'),
-    ('program381.c', '02-arrays-and-matrices/c/21-array-minimum-for-header-init.c'),
-    ('program382.c', '02-arrays-and-matrices/c/22-array-maximum-and-minimum-separate-calls.c'),
-    ('Program383.c', '02-arrays-and-matrices/c/23-array-maxmin-coordinator-case-error.c'),
-    ('Program384.c', '02-arrays-and-matrices/c/24-array-maxmin-dual-loop-case-error.c'),
-    ('Program385.c', '02-arrays-and-matrices/c/25-array-maxmin-single-pass-loop.c'),
-    ('Program386.c', '02-arrays-and-matrices/c/26-array-maxmin-difference.c'),
+    ('Program387.c', '02-arrays-and-matrices/c/27-array-increment-elements-in-place.c'),
+    ('Program388.c', '02-arrays-and-matrices/c/28-array-zero-even-elements.c'),
+    ('Program389.c', '02-arrays-and-matrices/c/29-array-normalize-odd-elements-to-one.c'),
+    ('Program390.c', '02-arrays-and-matrices/c/30-array-binary-parity-encoding.c'),
+    ('Program391.c', '02-arrays-and-matrices/c/31-array-parity-while-loop-infinite-flaw.c'),
+    ('Program392.c', '02-arrays-and-matrices/c/32-array-reverse-two-pointer-indices.c'),
+    ('Program393.c', '02-arrays-and-matrices/c/33-array-reverse-pointer-arithmetic.c'),
+    ('Program394.c', '02-arrays-and-matrices/c/34-array-check-palindrome-two-pointer.c'),
+
+    # C Programs (Module 03 - Strings)
+    ('Program400.c', '03-strings/c/40-string-reverse-display-strlen-index-loop.c'),
+    ('Program401.c', '03-strings/c/41-string-reverse-display-pointer-decrement.c'),
+    ('Program402.c', '03-strings/c/42-string-reverse-suffix-tail-display.c'),
+    ('Program403.c', '03-strings/c/43-string-reverse-nonstandard-strrev-error.c'),
+    ('Program404.c', '03-strings/c/44-string-reverse-display-custom-length.c'),
+    ('Program405.c', '03-strings/c/45-string-reverse-in-place-two-pointer.c'),
 ]
 
 FLAGGED_DUPLICATES = [
-    ('program380.c', '02-arrays-and-matrices/c/17-array-maximum-for-header-init.c', 'Identical Maximum logic using for-header initialization (iMax = Arr[0]) and identical dynamic allocation structure'),
+    ('Program395.c', '02-arrays-and-matrices/c/34-array-check-palindrome-two-pointer.c', 'Exact duplicate of Program394.c differing only by an extra blank line'),
+    ('Program396.c', '02-arrays-and-matrices/c/34-array-check-palindrome-two-pointer.c', 'Functional duplicate of Program394.c with identical palindrome() logic (only checks bRet == true)'),
+    ('Program397.c', '02-arrays-and-matrices/c/34-array-check-palindrome-two-pointer.c', 'Functional duplicate of Program394.c with identical palindrome() logic (only stores result in bRet)'),
+    ('Program398.c', '03-strings/c/10-string-input-scanf-scanset-multiword.c', 'Functional duplicate reading multiword scanset input and printing string'),
+    ('Program399.c', '03-strings/c/18-string-display-character-by-character.c', 'Exact functional duplicate traversing char* until null terminator and printing each character'),
 ]
 
 def sha256_of(path):
