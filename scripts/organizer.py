@@ -36,32 +36,30 @@ COMPARTMENTS = [
 ]
 
 ORGANIZATION_PLAN = [
-    # C Programs (Module 02 - Arrays & Matrices)
-    ('Program387.c', '02-arrays-and-matrices/c/27-array-increment-elements-in-place.c'),
-    ('Program388.c', '02-arrays-and-matrices/c/28-array-zero-even-elements.c'),
-    ('Program389.c', '02-arrays-and-matrices/c/29-array-normalize-odd-elements-to-one.c'),
-    ('Program390.c', '02-arrays-and-matrices/c/30-array-binary-parity-encoding.c'),
-    ('Program391.c', '02-arrays-and-matrices/c/31-array-parity-while-loop-infinite-flaw.c'),
-    ('Program392.c', '02-arrays-and-matrices/c/32-array-reverse-two-pointer-indices.c'),
-    ('Program393.c', '02-arrays-and-matrices/c/33-array-reverse-pointer-arithmetic.c'),
-    ('Program394.c', '02-arrays-and-matrices/c/34-array-check-palindrome-two-pointer.c'),
-
-    # C Programs (Module 03 - Strings)
-    ('Program400.c', '03-strings/c/40-string-reverse-display-strlen-index-loop.c'),
-    ('Program401.c', '03-strings/c/41-string-reverse-display-pointer-decrement.c'),
-    ('Program402.c', '03-strings/c/42-string-reverse-suffix-tail-display.c'),
-    ('Program403.c', '03-strings/c/43-string-reverse-nonstandard-strrev-error.c'),
-    ('Program404.c', '03-strings/c/44-string-reverse-display-custom-length.c'),
-    ('Program405.c', '03-strings/c/45-string-reverse-in-place-two-pointer.c'),
+    # C Programs (Module 07 - Recursion)
+    ('Program451.c', '07-recursion/c/01-display-message-unrolled-sequence-baseline.c'),
+    ('Program452.c', '07-recursion/c/02-display-message-for-loop-baseline.c'),
+    ('Program453.c', '07-recursion/c/03-display-message-while-loop-baseline.c'),
+    ('Program454.c', '07-recursion/c/04-recursion-implicit-auto-counter-infinite-flaw.c'),
+    ('Program455.c', '07-recursion/c/05-recursion-unbounded-infinite-call.c'),
+    ('Program456.c', '07-recursion/c/06-recursion-local-counter-reset-infinite-flaw.c'),
+    ('Program457.c', '07-recursion/c/07-recursion-explicit-auto-counter-reset-flaw.c'),
+    ('Program458.c', '07-recursion/c/08-recursion-static-counter-no-base-case-flaw.c'),
+    ('Program459.c', '07-recursion/c/09-recursion-explicit-auto-storage-infinite-flaw.c'),
+    ('Program460.c', '07-recursion/c/10-recursion-static-counter-bounded-display.c'),
+    ('Program461.c', '07-recursion/c/11-display-asterisks-while-loop-baseline.c'),
+    ('Program462.c', '07-recursion/c/12-display-asterisks-fixed-recursion.c'),
+    ('Program463.c', '07-recursion/c/13-display-asterisks-parameterized-while-loop.c'),
+    ('Program464.c', '07-recursion/c/14-display-asterisks-user-frequency-while-loop.c'),
+    ('Program465.c', '07-recursion/c/15-display-asterisks-user-frequency-recursion.c'),
+    ('Program466.c', '07-recursion/c/16-summation-natural-numbers-while-loop-baseline.c'),
+    ('Program467.c', '07-recursion/c/17-factorial-while-loop-baseline.c'),
+    ('Program468.c', '07-recursion/c/18-summation-natural-numbers-static-recursion.c'),
+    ('Program469.c', '07-recursion/c/19-factorial-static-recursion-int.c'),
+    ('Program470.c', '07-recursion/c/20-factorial-static-recursion-long-int.c'),
 ]
 
-FLAGGED_DUPLICATES = [
-    ('Program395.c', '02-arrays-and-matrices/c/34-array-check-palindrome-two-pointer.c', 'Exact duplicate of Program394.c differing only by an extra blank line'),
-    ('Program396.c', '02-arrays-and-matrices/c/34-array-check-palindrome-two-pointer.c', 'Functional duplicate of Program394.c with identical palindrome() logic (only checks bRet == true)'),
-    ('Program397.c', '02-arrays-and-matrices/c/34-array-check-palindrome-two-pointer.c', 'Functional duplicate of Program394.c with identical palindrome() logic (only stores result in bRet)'),
-    ('Program398.c', '03-strings/c/10-string-input-scanf-scanset-multiword.c', 'Functional duplicate reading multiword scanset input and printing string'),
-    ('Program399.c', '03-strings/c/18-string-display-character-by-character.c', 'Exact functional duplicate traversing char* until null terminator and printing each character'),
-]
+FLAGGED_DUPLICATES = []
 
 def sha256_of(path):
     with open(path, 'rb') as f:
