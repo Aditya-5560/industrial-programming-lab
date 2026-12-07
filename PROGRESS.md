@@ -9,10 +9,10 @@ This document tracks progress across the 16 modules in the **Logic Building with
 
 | Metric | Value |
 |---|---|
-| **Total Programs Completed** | **485** |
-| **Language Breakdown** | C: 327 \| C++: 56 \| Java: 58 \| JavaScript: 34 \| Go: 10 |
-| **Modules Started** | **8 / 16** |
-| **Current Active Module** | 01. Logic Building, 02. Arrays & Matrices, 03. Strings, 04. Bit Manipulation, 05. Memory Management, 06. Structures & Generic Programming, 09. Searching & Sorting, 10. Core Java |
+| **Total Programs Completed** | **505** |
+| **Language Breakdown** | C: 347 \| C++: 56 \| Java: 58 \| JavaScript: 34 \| Go: 10 |
+| **Modules Started** | **9 / 16** |
+| **Current Active Module** | 01. Logic Building, 02. Arrays & Matrices, 03. Strings, 04. Bit Manipulation, 05. Memory Management, 06. Structures & Generic Programming, 07. Recursion, 09. Searching & Sorting, 10. Core Java |
 
 ---
 
@@ -26,7 +26,7 @@ This document tracks progress across the 16 modules in the **Logic Building with
 | 04. Bit Manipulation | 11 | 0 | 0 | 0 | 0 | 11 |
 | 05. Memory Management | 13 | 2 | 0 | 0 | 0 | 15 |
 | 06. Structures And Generic Programming | 0 | 10 | 0 | 0 | 0 | 10 |
-| 07. Recursion | 0 | 0 | 0 | 0 | 0 | 0 |
+| 07. Recursion | 20 | 0 | 0 | 0 | 0 | 20 |
 | 08. Data Structure Implementation | 0 | 0 | 0 | 0 | 0 | 0 |
 | 09. Searching And Sorting | 9 | 0 | 0 | 0 | 0 | 9 |
 | 10. Core Java | 0 | 0 | 15 | 0 | 0 | 15 |
@@ -36,7 +36,7 @@ This document tracks progress across the 16 modules in the **Logic Building with
 | 14. Multithreading | 0 | 0 | 0 | 0 | 0 | 0 |
 | 15. Object Oriented Design | 0 | 0 | 0 | 0 | 0 | 0 |
 | 16. Design Patterns And Lld | 0 | 0 | 0 | 0 | 0 | 0 |
-| **Overall Total** | **327** | **56** | **58** | **34** | **10** | **485** |
+| **Overall Total** | **347** | **56** | **58** | **34** | **10** | **505** |
 
 ---
 
@@ -68,3 +68,4 @@ This document tracks progress across the 16 modules in the **Logic Building with
 | 2026-12-05 | 02. Arrays & Matrices | 15 | `075fdfa` |
 | 2026-12-06 | 02. Arrays & Matrices | 8 | `5d14f4c` |
 | 2026-12-06 | 03. Strings | 6 | `c22d909` |
+| 2026-12-07 | 07. Recursion | 20 | `0dbe408` |
