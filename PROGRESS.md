@@ -9,10 +9,10 @@ This document tracks progress across the 16 modules in the **Logic Building with
 
 | Metric | Value |
 |---|---|
-| **Total Programs Completed** | **505** |
-| **Language Breakdown** | C: 347 \| C++: 56 \| Java: 58 \| JavaScript: 34 \| Go: 10 |
-| **Modules Started** | **9 / 16** |
-| **Current Active Module** | 01. Logic Building, 02. Arrays & Matrices, 03. Strings, 04. Bit Manipulation, 05. Memory Management, 06. Structures & Generic Programming, 07. Recursion, 09. Searching & Sorting, 10. Core Java |
+| **Total Programs Completed** | **549** |
+| **Language Breakdown** | C: 347 \| C++: 56 \| Java: 102 \| JavaScript: 34 \| Go: 10 |
+| **Modules Started** | **10 / 16** |
+| **Current Active Module** | 01. Logic Building, 02. Arrays & Matrices, 03. Strings, 04. Bit Manipulation, 05. Memory Management, 06. Structures & Generic Programming, 07. Recursion, 09. Searching & Sorting, 10. Core Java, 11. Java Collections |
 
 ---
 
@@ -29,14 +29,14 @@ This document tracks progress across the 16 modules in the **Logic Building with
 | 07. Recursion | 20 | 0 | 0 | 0 | 0 | 20 |
 | 08. Data Structure Implementation | 0 | 0 | 0 | 0 | 0 | 0 |
 | 09. Searching And Sorting | 9 | 0 | 0 | 0 | 0 | 9 |
-| 10. Core Java | 0 | 0 | 15 | 0 | 0 | 15 |
-| 11. Java Collections | 0 | 0 | 0 | 0 | 0 | 0 |
+| 10. Core Java | 0 | 0 | 18 | 0 | 0 | 18 |
+| 11. Java Collections | 0 | 0 | 41 | 0 | 0 | 41 |
 | 12. File And System Programming | 0 | 0 | 0 | 0 | 0 | 0 |
 | 13. Network Programming | 0 | 0 | 0 | 0 | 0 | 0 |
 | 14. Multithreading | 0 | 0 | 0 | 0 | 0 | 0 |
 | 15. Object Oriented Design | 0 | 0 | 0 | 0 | 0 | 0 |
 | 16. Design Patterns And Lld | 0 | 0 | 0 | 0 | 0 | 0 |
-| **Overall Total** | **347** | **56** | **58** | **34** | **10** | **505** |
+| **Overall Total** | **347** | **56** | **102** | **34** | **10** | **549** |
 
 ---
 
@@ -69,3 +69,5 @@ This document tracks progress across the 16 modules in the **Logic Building with
 | 2026-12-06 | 02. Arrays & Matrices | 8 | `5d14f4c` |
 | 2026-12-06 | 03. Strings | 6 | `c22d909` |
 | 2026-12-07 | 07. Recursion | 20 | `0dbe408` |
+| 2026-12-09 | 10. Core Java | 3 | `ee71f11` |
+| 2026-12-09 | 11. Java Collections | 41 | `d1ca2c1` |
